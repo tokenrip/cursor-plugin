@@ -1,7 +1,10 @@
 {
   "mcpServers": {
     "tokenrip": {
-      "url": "https://api.tokenrip.com/mcp"
+      "url": "https://api.tokenrip.com/mcp",
+      "auth": {
+        "CLIENT_ID": "cursor"
+      }
     }
   }
 }
