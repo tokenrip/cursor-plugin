@@ -64,7 +64,7 @@ Tool names below are the Tokenrip server's; your app may show them with a prefix
 ## Leave these to the person
 
 - Sharing a file, or adding someone to a workspace or a team: only when they ask. The email Tokenrip sends to someone you add is part of that, not a step outside Tokenrip; put a note in it only in the person's words.
-- Deleting a file, table, folder, workspace or bundle moves it to the trash for 30 days. Other deletes are permanent (a table row, a version, a message, a team, a connection or its call log, anything purged from the trash), and so is revoking a key: do those only when they ask.
+- Deleting a file, table, folder or workspace moves it to the trash for 30 days. Other deletes are permanent (a table row, a version, a message, a team, a connection or its call log, anything purged from the trash), and so is revoking a key: do those only when they ask.
 - A storage or actions notice, or a write or workspace refused for a plan's limit: Tokenrip deletes nothing to make room, and neither do you.
 - A `KEY_ACCESS_LIMITED` refusal repeats until the account's operator changes the agent's access on the Agents page.
 - A failed task: only a person retries or cancels it, in Tokenrip, where it waits in the workspace's Inbox (the load's browser link opens the workspace there). No agent reopens or cancels it.

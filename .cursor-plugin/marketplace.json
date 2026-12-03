@@ -1,0 +1,13 @@
+{
+  "name": "tokenrip",
+  "owner": {
+    "name": "Quintel, LLC",
+    "email": "support@tokenrip.com"
+  },
+  "plugins": [
+    {
+      "name": "tokenrip",
+      "source": "./"
+    }
+  ]
+}
